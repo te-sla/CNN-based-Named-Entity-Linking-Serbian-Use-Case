@@ -69,3 +69,17 @@ Use the notebooks according to the model configuration you want to inspect or re
 4. `NEL_SerbNEL - CNN LOC.ipynb` builds the location-only setup and writes `my_output/my_kb_cnn_loc`, `my_output/my_nlp_cnn_loc`, and `my_output/my_nlp_el_cnn_loc`.
 
 The notebooks load prepared data with `Path('data').rglob('*.pkl')`, which currently resolves to `data/sentences_shuffled.pkl`. The XML file under `data/leximirka_examples/` is for reading and documentation only.
+
+## Citation
+
+If you use this code, notebooks, data preparation, or model artifacts, please cite the accompanying paper:
+
+```bibtex
+@article{IkonicNesic2026CNN,
+  author    = {Ikoni{\'c} Ne{\v{s}}i{\'c}, M. and Petalinkar, S. and Kitanovi{\'c}, O. and Stankovi{\'c}, R. and Utvi{\'c}, M.},
+  title     = {CNN-based Named Entity Linking: Serbian Use Case},
+  journal   = {Poznan Studies in Contemporary Linguistics},
+  year      = {2026},
+  note      = {In press},
+}
+```
