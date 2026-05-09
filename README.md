@@ -45,7 +45,7 @@ The `data/` directory includes one prepared notebook dataset:
 
 The original source-split `.pkl` files were combined into this one shuffled file. The corpus segmentation used during experiment preparation is intentionally not published.
 
-`data/dataset_v4.pkl` is intentionally not included. It contains data derived from Leximirka, which is proprietary and cannot be redistributed in this repository. The file `data/leximirka_examples/sentences-10k-sintetic_shuffled.xml` is included only as a human-readable demonstration sample of synthetic Leximirka-style sentences and entity markup. It is not loaded by the notebooks and is not required to run the code.
+`data/dataset_v4.pkl` is intentionally not included because it contains private source data and corpus composition used during experiment preparation. The file `data/synthetic_examples/sentences-10k-sintetic_shuffled.xml` is included only as a human-readable demonstration sample of synthetic sentences and entity markup. It is not loaded by the notebooks and is not required to run the code.
 
 Evaluation corpora are not included. In particular, the sr-geography evaluation corpus and other evaluation artifacts from the original working directory were excluded because this repository is a training-notebook copy, not a full evaluation corpus release.
 
@@ -68,7 +68,7 @@ Use the notebooks according to the model configuration you want to inspect or re
 3. `NEL_SerbNEL - CNN_2 .ipynb` uses the shared CNN knowledge base and writes `my_output/my_nlp_el_cnn2`.
 4. `NEL_SerbNEL - CNN LOC.ipynb` builds the location-only setup and writes `my_output/my_kb_cnn_loc`, `my_output/my_nlp_cnn_loc`, and `my_output/my_nlp_el_cnn_loc`.
 
-The notebooks load prepared data with `Path('data').rglob('*.pkl')`, which currently resolves to `data/sentences_shuffled.pkl`. The XML file under `data/leximirka_examples/` is for reading and documentation only.
+The notebooks load prepared data with `Path('data').rglob('*.pkl')`, which currently resolves to `data/sentences_shuffled.pkl`. The XML file under `data/synthetic_examples/` is for reading and documentation only.
 
 ## Citation
 
