@@ -4,19 +4,16 @@ This repository contains the training notebooks and required static artifacts fo
 
 The code accompanies the paper "CNN-based Named Entity Linking: Serbian Use Case". The experiments build entity-linking pipelines on top of CNN-based Serbian NER models and compare four training configurations:
 
-- `srNEL-all`: SrpCNNER2 base NER model with the entity linker trained on all seven entity types.
-- `srNEL-top3`: SrpCNNER2 base NER model with the entity linker trained on the three most frequent entity types: PERS, LOC, and ORG.
-- `srNEL-loc`: SrpCNNER2 base NER model with the entity linker trained only on LOC entities.
-- `srNEL-LOCfull`: specialized `SrpCNNER2-loc` base NER model with the entity linker trained only on LOC entities.
+| Paper configuration | Training notebook | Base NER model | Linker training setup | Final output model |
+| --- | --- | --- | --- | --- |
+| `srNEL-all` | [`NEL_SerbNEL - CNN.ipynb`](NEL_SerbNEL%20-%20CNN.ipynb) | `SrpCNNER/` | All seven entity types | `my_output/my_nlp_el_cnn/` |
+| `srNEL-top3` | [`NEL_SerbNEL - CNN_1 .ipynb`](NEL_SerbNEL%20-%20CNN_1%20.ipynb) | `SrpCNNER/` | PERS, LOC, and ORG; the notebook discards ROLE, DEMO, EVENT, and WORK | `my_output/my_nlp_el_cnn1/` |
+| `srNEL-loc` | [`NEL_SerbNEL - CNN_2 .ipynb`](NEL_SerbNEL%20-%20CNN_2%20.ipynb) | `SrpCNNER/` | LOC only; the notebook discards PERS, ORG, ROLE, DEMO, EVENT, and WORK | `my_output/my_nlp_el_cnn2/` |
+| `srNEL-LOCfull` | [`NEL_SerbNEL - CNN LOC.ipynb`](NEL_SerbNEL%20-%20CNN%20LOC.ipynb) | `SRPCNNERLOC/model-best/` | LOC-only training with the specialized location NER model | `my_output/my_nlp_el_cnn_loc/` |
 
 ## Contents
 
-Main training notebooks:
-
-- `NEL_SerbNEL - CNN.ipynb`
-- `NEL_SerbNEL - CNN_1 .ipynb`
-- `NEL_SerbNEL - CNN_2 .ipynb`
-- `NEL_SerbNEL - CNN LOC.ipynb`
+Main training notebooks and final output models are listed in the table above.
 
 Local helper code:
 
