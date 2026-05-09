@@ -1,5 +1,11 @@
-# Leximirka Examples Placeholder
+# Leximirka Synthetic Example
 
-Leximirka-derived data is not included in this repository because Leximirka is proprietary and cannot be redistributed here.
+This directory contains a human-readable XML sample of synthetic Leximirka-style sentences:
 
-Place a selected, shareable example file in this directory later if one is approved for release. Document the source, license, and redistribution permission next to the example before sharing it publicly.
+- `sentences-10k-sintetic_shuffled.xml`
+
+The XML shows example sentence text with inline named-entity markup such as `class` and Wikidata `qid` attributes. It is included for demonstration and inspection only.
+
+This file is not loaded by the notebooks and is not part of the runnable training data path. The notebooks use the prepared pickle dataset in `data/sentences_shuffled.pkl`.
+
+Leximirka itself is proprietary. The private source data and corpus composition used during experiment preparation are not redistributed in this repository.
