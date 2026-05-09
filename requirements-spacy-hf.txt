@@ -1,0 +1,8 @@
+spacy==3.5.4
+numpy<2
+spacy-huggingface-hub==0.0.10
+huggingface_hub==1.13.0
+typer==0.7.0
+click==8.1.8
+build==1.5.0
+wheel==0.43.0
